@@ -1,5 +1,9 @@
 # POWER
 
+## [2.7.0]
+- New Features
+    - Added power_mode_t enumeration for power modes.
+
 ## [2.6.4]
 
 - Fixed CERT INT31-C: Prevent data loss in integer type conversions.
